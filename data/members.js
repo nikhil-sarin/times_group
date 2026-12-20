@@ -53,7 +53,6 @@ TIMES.members = [
     arxiv: "https://arxiv.org/search/?searchtype=author&query=Lovick%2C+Toby",
     email: "",
   },
-
     {
     name: "Lisa Kelsey",
     role: "Leverhulme and Isaac Newton Trust Early Career Fellow",
@@ -63,6 +62,16 @@ TIMES.members = [
     website: "https://lkelsey.github.io",
     arxiv: "https://arxiv.org/search/?searchtype=author&query=Kelsey%2C+L",
     email: "",
+  },
+    {
+    name: "Tomasz Kinowski",
+    role: "PhD student",
+    photo: "assets/img/people/tomasz.jpg",
+    interests: ["Gravitational-wave inference", "LISA", "Time-frequency data analysis", "Tests of general relativity"],
+    website: "https://www.kicc.cam.ac.uk/people/tomasz-kinowski",
+    github: "tomaszkinowski",
+    arxiv: "https://arxiv.org/search/?searchtype=author&query=Kinowski%2C+Tomasz",
+    email: "tk593@cam.ac.uk",
   },
 ];
 
