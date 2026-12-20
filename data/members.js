@@ -69,6 +69,7 @@ TIMES.members = [
     photo: "assets/img/people/tomasz.jpg",
     interests: ["Gravitational-wave inference", "LISA", "Time-frequency data analysis", "Tests of general relativity"],
     website: "https://www.kicc.cam.ac.uk/people/tomasz-kinowski",
+    github: "tomaszkinowski",
     arxiv: "https://arxiv.org/search/?searchtype=author&query=Kinowski%2C+Tomasz",
     email: "tk593@cam.ac.uk",
   },
